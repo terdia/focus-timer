@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Focus Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>⏱️ Focus Timer</h1>
+        
+        <div class="timer-display">
+            <span id="minutes">25</span>:<span id="seconds">00</span>
+        </div>
+        
+        <div class="progress-ring">
+            <svg viewBox="0 0 120 120">
+                <circle class="progress-ring-bg" cx="60" cy="60" r="54"/>
+                <circle class="progress-ring-progress" id="progress" cx="60" cy="60" r="54"/>
+            </svg>
+        </div>
+        
+        <div class="controls">
+            <button id="startBtn" class="btn btn-primary">Start</button>
+            <button id="pauseBtn" class="btn btn-secondary hidden">Pause</button>
+            <button id="resetBtn" class="btn btn-secondary">Reset</button>
+        </div>
+        
+        <div class="presets">
+            <button class="preset" data-time="25">25 min</button>
+            <button class="preset" data-time="15">15 min</button>
+            <button class="preset" data-time="5">5 min</button>
+        </div>
+        
+        <p class="footer">Built by Munchkin 🎉</p>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
